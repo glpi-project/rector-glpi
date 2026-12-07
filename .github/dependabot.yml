@@ -5,14 +5,3 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-
-  - package-ecosystem: "composer"
-    directory: "/"
-    schedule:
-      interval: "monthly"
-    versioning-strategy: "increase"
-    allow:
-      - dependency-type: "development"
-    groups:
-      dev-dependencies:
-        dependency-type: "development"
